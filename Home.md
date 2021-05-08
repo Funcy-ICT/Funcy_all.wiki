@@ -25,3 +25,5 @@
 - 三上晴也
 - 山本雄平
 - 若松丈人
+
+[Funcy_紹介スライド](https://github.com/Funcy-ICT/Funcy_all/files/6445757/Funcy_.pdf)
